@@ -20,7 +20,8 @@ def main():
 
         result = groq_service.analyze_image_bytes(
             image_bytes=image_bytes,
-            mime_type="image/jpeg"
+            mime_type="image/jpeg",
+            supplied_category="Unknown",
         )
 
         print("\nGroq connection successful!")
